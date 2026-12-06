@@ -1,0 +1,21 @@
+{
+  "schema": "DSH05_endpoint_lock_v1",
+  "primary": "5X compact hepatocellular vacuole area fraction (percent), method A",
+  "sensitivity": "B0 only; same numerator, yellow retained in denominator",
+  "unit": "mouse; one 5X field per mouse; four mice/group",
+  "analysis": "exact omnibus between-group sum of squares, all 34650 balanced assignments; all three two-sided pairwise mean differences, all 70 assignments; Holm correction within endpoint; B0 sensitivity only",
+  "limits": "Exploratory supporting morphology; high PPV, unstable low sensitivity; no total steatosis or lipid-specific endpoint; exchangeability assumed, not proof of randomization; one reviewer; nominal magnification",
+  "pinned_C": {
+    "blinded_5X_exclusion_QC.csv": "2dd1880a6fa880041ca77eb74a87148dbfc3d67bfb4e3c33c0d27ea5303368a8",
+    "report.txt": "79ef7f4b0935ab4abb3b087f0b0d335ecba6381e01d0ac6f0c4e1ea5fff1a53b"
+  },
+  "pinned_E": {
+    "metrics.json": "71ab22d24878cace1ed2fd50064234f37cfc05cf9e9121884b48374e86927835",
+    "point_classifications.csv": "8d55eeef1c6490c7d8f21b4eca06da74544b2fd5c1398df18f38aa5527c858d9",
+    "report.txt": "dd921b56a3acb67de0bdd9806eccd80b4573edf895cbc0e1af127c8e1afb5328",
+    "review_annotations.json": "1f4336acb59c7bb7596421d4c8a0712c745c92ee4caaff3b17bd1c72278829cd",
+    "stratum_summary.csv": "68fae065d7e31e3711ad3fd0ba69f0bd2d65e83929941603adc9660b98c9d080"
+  },
+  "pinned_D3": "d979148923adb4f2c03992574c87796d5f8bb688f8acde2f739ea8b2e084bed2",
+  "script_sha256": "8ed1488f6af29a5e98748ea0bb8789a20c5b6c459a3d77357c154d5f06b8d221"
+}

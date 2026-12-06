@@ -1,0 +1,28 @@
+{
+  "status": "CALIBRATION_REVIEW_REQUIRED",
+  "source_H01_manifest_sha256": "08090cdd92f34386a8b446a11016751121b0885eb875404965bf63e90b3982da",
+  "source_blinded_qc_sha256": "aa4859d88f8029d72d129b04ef60ae16010648a45cc2cd63e6d71ab331621f51",
+  "primary_ORO_fields": 92,
+  "ORO_200X": 69,
+  "ORO_50X": 23,
+  "pilot_200X": 16,
+  "pilot_50X": 8,
+  "duplicate_pairs": 8,
+  "candidate_definitions": {
+    "red_gate": "H <= 0.11 or H >= 0.95, V >= 0.15, R > G, R > B; HSV normalized to [0,1]",
+    "HSV_S20": "red gate and S >= 0.20",
+    "HSV_S30": "red gate and S >= 0.30",
+    "HSV_S40": "red gate and S >= 0.40",
+    "LAB_A15": "red gate and CIELAB a* >= 15 (RGB assumed sRGB)"
+  },
+  "scale_bar_exclusion": "bottom-right 15% width x 10% height, fixed across fields",
+  "denominator": "frame minus fixed annotation corner; NOT validated tissue ROI",
+  "limitations": [
+    "No tissue or vascular lumen segmentation yet; no claims of actual lipid area.",
+    "No normalization or adaptive per-image thresholds. No group labels or treatment statistics.",
+    "50X is independent exploratory calibration; no pooling with 200X.",
+    "No duplicate automatically excluded.",
+    "No positive control images used for calibration."
+  ],
+  "next_gate": "Visual review of original/overlay images; select one primary segmentation rule before unblinding, agree on ROI/exclusions and then quantify."
+}

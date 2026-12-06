@@ -1,0 +1,14 @@
+{
+  "primary_magnitude": "200X",
+  "primary_endpoint": "HSV_S40_frame_pct",
+  "endpoint_label": "Strong ORO-positive area / analyzed image frame (fixed scale-bar corner excluded); not exact intracellular lipid area.",
+  "reason_for_blinded_revision": "H03A inspection showed partial missed lumens and false exclusion of pale tissue; 200X fields are tissue-dominated and rank agreement across all denominators was exactly 1.0 before unblinding. Fixed-frame primary avoids uncertain anatomical exclusions. Previously proposed anatomical ROI retained as sensitivity.",
+  "primary_comparison": "early HH vs CH (historical primary contrast; retrospective blinded reanalysis, not prospective preregistration)",
+  "primary_family": "four within-cohort HH-vs-CH and HH-vs-NH comparisons at 200X; exact two-sided rank permutation tests with Holm correction across four.",
+  "effect": "HH minus control in percentage points; mean difference with unadjusted 95% Welch CI; median difference and rank-biserial correlation.",
+  "timing_family": "early minus late HH-control difference in means; two Welch-Satterthwaite contrasts, Holm across two; not causal timing because cohort, duration and staining/acquisition may differ.",
+  "sensitivity": "All 3 color rules x 3 denominators at each magnification. Exploratory p values, no independent discovery claims. 50X HSV_S40 outer-only prespecified supporting measure; 50X has one field per mouse and uncertain masks. No pooling magnifications.",
+  "field_aggregation": "sum positive pixels / sum denominator pixels across all 3 (200X) or 1 (50X) fields per mouse. No statistical tests on fields as independent replicates.",
+  "exclusions": "All 92 reviewed ORO fields kept. PTC and BALB/c controls excluded. No H&E quantification.",
+  "limitations": "Retrospective analysis; original group-level results previously known. Blinded algorithm selection is not independent biological replication. Different animals in cohorts, uncertain field sampling/overlap and staining conditions."
+}

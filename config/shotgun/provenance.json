@@ -1,0 +1,90 @@
+{
+  "run": "ERR12660948",
+  "submitted_fastq_md5": "cb9cdc36d8fa20492c49717112d77e3a",
+  "original_fasta_gz_md5": "08b3f841159730a06d21d45fd643ee14",
+  "assembly_sha256": "309dec1cbb76193934cd57a407964636b9129facaf0ddabd3300c8138d82ec99",
+  "assembly_bytes": 284212602,
+  "assembly_contigs": 783,
+  "assembly_bp": 279543456,
+  "chromosome": {
+    "length": 2359927,
+    "gc_pct": 31.12762,
+    "n_count": 0,
+    "sha256_sequence": "d98a23bfca6e0f9b2331cc8cdb95423e48f3ce696b91141d1f6384ae60e7c87a"
+  },
+  "target": "contig_1503",
+  "original_protein_fasta_sha256": "fd8ec042c818a5f9852d0233fb134e8f08fe828f0efbc36f50c151726d808a83",
+  "hmmer_query_sha256": "189c0d9e659600e9d42c4e429e6e208b29cd72fdb0a80c39174532424f65420d",
+  "dbcan_query_sha256": "5c417518e78f04b8d873266aa7fc5dba4a145cea395dc9727594dd59befd8028",
+  "gff_sha256": "b658a5f4d095a904fcc56ae89b6b633107752879a1a3814258f2930d380f11e9",
+  "orf_count": 2158,
+  "versions": {
+    "Flye": "2.9.2-b1794",
+    "minimap2": "2.31-r1302",
+    "Prodigal": "2.6.3",
+    "HMMER": "3.4",
+    "fastANI": null,
+    "samtools": null,
+    "BLAST+": null
+  },
+  "references": {
+    "GCF_000487995.2": {
+      "genome_sha256": "16a1927af100ad2c1d13d01c5fef196e8b26b8b0eb4a57e78267f5de81037ca8",
+      "archive_sha256": "4cdb6b2f5d68eb82206c794d234620359fd6ad06cedd2ac7e31f917b22eb0fa6"
+    },
+    "GCA_900157005.1": {
+      "genome_sha256": "cc497b382d6a44076d4f9985361d6df7557cc8b89c0d1e49ffc162ff7e46b109",
+      "archive_sha256": "e936b0989ff2afbc2618c62ce5e4fcdf2b12e43c7dc714b003ae14d47050451c"
+    }
+  },
+  "ani": {
+    "GCF_000487995.2": [
+      {
+        "direction": "query_to_reference",
+        "ANI_pct": 99.9523,
+        "fragments_matched": 771,
+        "fragments_total": 786,
+        "fragment_match_fraction": 0.9809160305343512
+      },
+      {
+        "direction": "reference_to_query",
+        "ANI_pct": 99.9209,
+        "fragments_matched": 777,
+        "fragments_total": 782,
+        "fragment_match_fraction": 0.9936061381074168
+      }
+    ],
+    "GCA_900157005.1": [
+      {
+        "direction": "query_to_reference",
+        "ANI_pct": 99.9032,
+        "fragments_matched": 743,
+        "fragments_total": 786,
+        "fragment_match_fraction": 0.94529262086514
+      },
+      {
+        "direction": "reference_to_query",
+        "ANI_pct": 99.8706,
+        "fragments_matched": 758,
+        "fragments_total": 764,
+        "fragment_match_fraction": 0.9921465968586387
+      }
+    ]
+  },
+  "depth": {
+    "status": "DONE",
+    "depth_positions_returned": 2359927,
+    "median_depth": 44,
+    "mean_depth": 44.743,
+    "pct_zero": 0.0,
+    "pct_below_10x": 0.0,
+    "pct_windows_deviate_0_4_to_2_5x": 0.0,
+    "note": "Reads were competitively mapped to the entire Flye assembly, retaining only target primary alignments.",
+    "bam_size_bytes": 56511240,
+    "original_fastq_bytes": 17475631877,
+    "read_mapping_status": "COMPETITIVE_FULL_ASSEMBLY"
+  },
+  "ko_list_sha256": "0da0b968886270c4a611e0c874e5a7264097641cf0a85d50a623b45ec6467982",
+  "dbcan_sha256": "396c791fb13defab152864d8046687ef03b492937ec6f9bbab008bc77cbaa7a5",
+  "dbcan_hmm_count": 875
+}

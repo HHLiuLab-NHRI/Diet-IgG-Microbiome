@@ -1,0 +1,20 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "images": 268,
+  "expected_images_from_listing": 268,
+  "primary_images": 201,
+  "control_images": 67,
+  "mice": 31,
+  "primary_mice": 23,
+  "identity_issues_count": 0,
+  "decode_review_count": 0,
+  "exact_RGB_duplicate_pairs": 0,
+  "similar_dHash_pairs": 8,
+  "notes": [
+    "No segmentation, pixel calibration, exclusions, or statistics performed.",
+    "Resolution tags are not automatically interpreted as specimen micrometers.",
+    "Similarity flags are review-only; no automatic deletion.",
+    "Original files not modified.",
+    "Blind IDs are random per new run; preserve private manifest."
+  ]
+}

@@ -1,0 +1,9 @@
+ko	PICRUSt2_predicted_copies	chromosome_threshold_passing_ORFs	ORFs	chromosome_evidence	status
+K00700	0	0		No confident assignment	COUNT_MATCH
+K00705	0	0		No confident assignment	COUNT_MATCH
+K00703	2	2	1044,1271	Threshold-passing annotation	COUNT_MATCH
+K16149	1	1	1042	Threshold-passing annotation	COUNT_MATCH
+K00688	1	1	1762	Threshold-passing annotation	COUNT_MATCH
+K22451	1	1	1046	Threshold-passing annotation	COUNT_MATCH
+K00975	0	0		No confident assignment	COUNT_MATCH
+K02438	0	0		No confident assignment	COUNT_MATCH

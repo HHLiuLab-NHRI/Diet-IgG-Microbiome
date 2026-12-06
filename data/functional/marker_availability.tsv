@@ -1,0 +1,29 @@
+cohort	trait	marker	label	available	units	lead_copies	positive_retained_ASVs
+early	KO	K00703	glycogen synthase	True	predicted copies/community genome equivalent	2	310
+early	KO	K00688	glycogen phosphorylase	True	predicted copies/community genome equivalent	1	300
+early	KO	K16149	GH57-associated branching	True	predicted copies/community genome equivalent	1	1
+early	KO	K00700	alternative branching (GlgB)	True	predicted copies/community genome equivalent	0	299
+early	KO	K22451	GH57-associated chain transfer	True	predicted copies/community genome equivalent	1	1
+early	KO	K00705	alternative chain transfer (MalQ)	True	predicted copies/community genome equivalent	0	292
+early	KO_pair_sum	branching_sum	K16149 + K00700 (sum)	True	predicted copies/community genome equivalent	1	300
+early	KO_pair_max	branching_max	K16149 + K00700 (max)	True	max selected KO copies/community genome equivalent	1	300
+early	KO_pair_presence	branching_presence	K16149 + K00700 (presence)	True	fraction of retained genome equivalents	1	300
+early	KO_pair_sum	chain_transfer_sum	K22451 + K00705 (sum)	True	predicted copies/community genome equivalent	1	293
+early	KO_pair_max	chain_transfer_max	K22451 + K00705 (max)	True	max selected KO copies/community genome equivalent	1	293
+early	KO_pair_presence	chain_transfer_presence	K22451 + K00705 (presence)	True	fraction of retained genome equivalents	1	293
+early	EC	2.4.1.18	native EC branching prediction	True	predicted copies/community genome equivalent	1	300
+early	EC	2.4.1.25	native EC chain transfer prediction	True	predicted copies/community genome equivalent	1	293
+late	KO	K00703	glycogen synthase	True	predicted copies/community genome equivalent	2	286
+late	KO	K00688	glycogen phosphorylase	True	predicted copies/community genome equivalent	1	272
+late	KO	K16149	GH57-associated branching	True	predicted copies/community genome equivalent	1	1
+late	KO	K00700	alternative branching (GlgB)	True	predicted copies/community genome equivalent	0	271
+late	KO	K22451	GH57-associated chain transfer	True	predicted copies/community genome equivalent	1	1
+late	KO	K00705	alternative chain transfer (MalQ)	True	predicted copies/community genome equivalent	0	258
+late	KO_pair_sum	branching_sum	K16149 + K00700 (sum)	True	predicted copies/community genome equivalent	1	272
+late	KO_pair_max	branching_max	K16149 + K00700 (max)	True	max selected KO copies/community genome equivalent	1	272
+late	KO_pair_presence	branching_presence	K16149 + K00700 (presence)	True	fraction of retained genome equivalents	1	272
+late	KO_pair_sum	chain_transfer_sum	K22451 + K00705 (sum)	True	predicted copies/community genome equivalent	1	259
+late	KO_pair_max	chain_transfer_max	K22451 + K00705 (max)	True	max selected KO copies/community genome equivalent	1	259
+late	KO_pair_presence	chain_transfer_presence	K22451 + K00705 (presence)	True	fraction of retained genome equivalents	1	259
+late	EC	2.4.1.18	native EC branching prediction	True	predicted copies/community genome equivalent	1	272
+late	EC	2.4.1.25	native EC chain transfer prediction	True	predicted copies/community genome equivalent	1	259

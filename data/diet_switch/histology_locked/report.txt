@@ -1,0 +1,5 @@
+PASS_DSH05_UNBLINDED_ANALYSIS
+12 original TIFF hashes authenticated; four mice per group.
+A primary operational endpoint; B0 denominator sensitivity only.
+Exact two-sided pairwise permutations: 70, minimum attainable p=2/70; Holm across 3. Omnibus: 34650.
+Inference assumes label exchangeability; no claim of randomization. Histological index is not total steatosis.

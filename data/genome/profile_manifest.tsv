@@ -1,0 +1,9 @@
+ko	definition	threshold	score_type	profile_sha256	reported_orfs	passing_orfs	best_score	best_orf	best_margin
+K00700	1,4-alpha-glucan branching enzyme [EC:2.4.1.18]	297.73	full	ef77dbf24e4f82ad800c26cd8a4e841305ebc2700547d283b449e4cd113c31da	1462	0	14.6	contig_1503_442	-283.13
+K00705	4-alpha-glucanotransferase [EC:2.4.1.25]	115.9	full	42cdf607d26054b8d260ca5bd5c23323c7b2cb7052ca60865333fd6d5263d6df	1238	0	4.4	contig_1503_134	-111.5
+K00703	starch synthase [EC:2.4.1.21]	238.5	domain	ef9765132b38c3d6e7b1f483bec540c80c5adfdce6848e1ab0b518f6a2d30ae9	1440	2	596.8	contig_1503_1271	358.3
+K16149	1,4-alpha-glucan branching enzyme [EC:2.4.1.18]	186.3	full	0236d4f2aca5d0347e7c03e90f3f7cb8c19db08016dcc7c992b3149b83f27d85	1384	1	690.7	contig_1503_1042	504.4
+K00688	glycogen phosphorylase [EC:2.4.1.1]	108.23	full	3d17c893f0f99fd5a5300aa94abf4953d253c53493ccc89b5a63a336da7b259d	1420	1	405.0	contig_1503_1762	296.77
+K22451	4-alpha-glucanotransferase [EC:2.4.1.25]	210.5	full	fcc779c23d256f1f4e45d725020c620d4e380f28eafcbcf704f24e89c37a99b7	1497	1	700.3	contig_1503_1046	489.8
+K00975	glucose-1-phosphate adenylyltransferase [EC:2.7.7.27]	192.9	full	4a1fd830c071b190d47e9197fb2476350211da51bad685ae1180beab76f698cd	1534	0	148.1	contig_1503_1048	-44.8
+K02438	glycogen debranching enzyme [EC:3.2.1.196]	967.97	domain	246d53f116c19f90ee5c97a35b4bd168ec43ff5c67a39ccffda5e341a58f83be	1161	0	4.6	contig_1503_1843	-963.37

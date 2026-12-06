@@ -1,0 +1,91 @@
+{
+  "build": "pyhdfd78af_2",
+  "database": "PICRUSt2-SC",
+  "files": {
+    "archaea/16S.txt.gz": {
+      "bytes": 4563,
+      "sha256": "5c341331b9c3cbb4c204db5e04b3ca637b59ecdcb2e94879a30fe348e35cf9a4",
+      "uncompressed_bytes": 18060
+    },
+    "archaea/arc_ref/arc_ref.fna": {
+      "bytes": 1554102,
+      "sha256": "8bed5e8100698f56ecad91f9248cfb3dcac3b8bacd79127020416d2ae7d28344"
+    },
+    "archaea/arc_ref/arc_ref.hmm": {
+      "bytes": 261525,
+      "sha256": "9cb3bf86ef6466cec313004f65d86f08b4ccd4ddaf9b27edc6c1b06616f92ae2"
+    },
+    "archaea/arc_ref/arc_ref.model": {
+      "bytes": 130,
+      "sha256": "30f458f6be9be9dfc8114f7456ffa930ec6b5b6f24f8f85d90f2da2290998abc"
+    },
+    "archaea/arc_ref/arc_ref.raxml_info": {
+      "bytes": 873,
+      "sha256": "0eaea88d09ed0732b74a5fda1e11583c2e0a290622668384242a307ce0629fef"
+    },
+    "archaea/arc_ref/arc_ref.tre": {
+      "bytes": 38700,
+      "sha256": "103131c60837b95ffca8ac6fd0d98d43a647fa2ebb66d54e7186c68e7dcf79c7"
+    },
+    "archaea/ec.txt.gz": {
+      "bytes": 490962,
+      "sha256": "09fd99e5920292882c267ed00a417b204904a7c3af89f28bd6633a7b8fe1a76a",
+      "uncompressed_bytes": 4709664
+    },
+    "archaea/ko.txt.gz": {
+      "bytes": 1102655,
+      "sha256": "478852cc32aa8159e0153d878bb830b229eaed39a9f172dc381ce316f36cc1e4",
+      "uncompressed_bytes": 12700974
+    },
+    "bacteria/16S.txt.gz": {
+      "bytes": 119690,
+      "sha256": "61347081b42846d2cd5a298a4464d78e215055a3bdce7e4c93dde52fa3e234d9",
+      "uncompressed_bytes": 484031
+    },
+    "bacteria/bac_ref/bac_ref.fna": {
+      "bytes": 43579896,
+      "sha256": "875c4efb958608f97389c0e9d5ec85bc18e541f106a4165f5a595e6b68dadf61"
+    },
+    "bacteria/bac_ref/bac_ref.hmm": {
+      "bytes": 271262,
+      "sha256": "ee69fe51344a83c134a9fabaa646818aea24038c10169e9b78e7eaccca2ed99e"
+    },
+    "bacteria/bac_ref/bac_ref.model": {
+      "bytes": 130,
+      "sha256": "30df1592757dce109a023749c430a5b396a0d6777e6136dd123a5696eb3fe6e9"
+    },
+    "bacteria/bac_ref/bac_ref.raxml_info": {
+      "bytes": 877,
+      "sha256": "f06e88d1b42ee499f56f64c76fdaa9b561cc9d6edfcb67f65cee17535c7d8344"
+    },
+    "bacteria/bac_ref/bac_ref.tre": {
+      "bytes": 1054344,
+      "sha256": "90a46116c9947d62c26fd17a3ca37c804ae3a2e899aaa7a0dbb0e1e2829cad81"
+    },
+    "bacteria/ec.txt.gz": {
+      "bytes": 20609897,
+      "sha256": "cbd50a85a49fd986f2749209e75ac9a552f385534eec0a7c9ee42bb3a10d2e86",
+      "uncompressed_bytes": 200986184
+    },
+    "bacteria/ko.txt.gz": {
+      "bytes": 52274539,
+      "sha256": "d2d8ce141030afd2d5b1c1276609ee01849165f51cd49460598ee65ff04c0042",
+      "uncompressed_bytes": 741933332
+    },
+    "description_mapfiles/metacyc-pwy_name.txt.gz": {
+      "bytes": 38054,
+      "sha256": "5fafe928b89cadd9dc79ae62cebbed4f30b1afab987f5530b32821877897383c",
+      "uncompressed_bytes": 150314
+    },
+    "pathway_mapfiles/ec_level4_to_metacyc_rxn_new.tsv": {
+      "bytes": 166319,
+      "sha256": "dbea809a923ea4f1fe2300c97b39e08ad6c5fd75f1a6e56bde97bed19a53b6b0"
+    },
+    "pathway_mapfiles/metacyc_pathways_structured_filtered_v24.txt": {
+      "bytes": 185362,
+      "sha256": "9020a8b03eb16c6cf8b9013661c85dba76f1fad9355d5ca950617e5ca7a1d3cc"
+    }
+  },
+  "format_version": 1,
+  "picrust2_version": "2.6.3"
+}

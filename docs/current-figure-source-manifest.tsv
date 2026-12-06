@@ -1,0 +1,4 @@
+path	bytes	sha256
+scripts/regenerate_current_figures.py	20742	d4b02879ac17e3142b5cc30221557fcbeca8c39c96da7ae529fd26f9e3f2818a
+scripts/replay_restored_endpoints.py	6445	ba812db4a2354c107fc3d88b98867cc1751a25ae05d461aad1ec0d82e46a3d24
+docs/current-figure-replay.md	3768	4b9e1408be8877acf197d60320e19016ae8586c7af3c9e5f9892db08ec00538b

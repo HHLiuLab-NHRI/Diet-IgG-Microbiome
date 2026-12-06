@@ -1,0 +1,82 @@
+name: Processed-data reproducibility
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      MPLBACKEND: Agg
+      PYTHONHASHSEED: "0"
+      PYTHONOPTIMIZE: ""
+    steps:
+      - name: Check out committed inputs
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.13.18"
+      - name: Install pinned analysis dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+          python --version
+          python -m pip freeze
+      - name: Verify all manifests
+        run: |
+          python scripts/check_release_manifests.py
+          python scripts/verify_inputs.py
+      - name: Replay tables and statistical checks
+        run: |
+          python scripts/replay_tables.py
+          python scripts/check_expected_results.py
+          python scripts/replay_microbiome.py
+          python scripts/replay_figure1c.py
+          python scripts/replay_functional.py
+          python scripts/replay_phenotypes.py
+          python scripts/replay_restored_endpoints.py --repo .
+          python scripts/replay_dual_magnification.py
+      - name: Verify integrated manuscript source and replay diet-switch and cross-ASV analyses
+        run: |
+          python scripts/verify_integrated_sources.py
+          python scripts/replay_diet_switch.py --output results/diet_switch.json
+          python scripts/replay_cross_asv.py --output results/cross_asv.csv
+      - name: Check archived genomic, histological and sequencing inputs
+        run: |
+          python scripts/replay_shotgun.py
+          python scripts/replay_histology_images.py
+          python scripts/prepare_picrust2_inputs.py
+      - name: Render fourteen current content figures and check outputs
+        run: |
+          python scripts/regenerate_current_figures.py
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          from PIL import Image
+          p = Path("results/figure_replay_current")
+          report = json.loads((p/"report.json").read_text())
+          expected = {f"Figure_{i}.png" for i in range(1,9)} | {f"Supplementary_Figure_S{i}.png" for i in range(1,7)}
+          assert report["status"] == "PASS_CURRENT_CONTENT_RENDER"
+          assert set(report["figures"]) == expected == {f.name for f in p.glob("*.png")}
+          for name, digest in report["figures"].items():
+              f = p/name
+              assert hashlib.sha256(f.read_bytes()).hexdigest() == digest
+              with Image.open(f) as im:
+                  im.verify()
+          print("PASS: fourteen current content renderings")
+          PY
+      - name: Ensure no tracked input changed
+        run: |
+          git diff --exit-code HEAD
+          test -z "$(git status --porcelain --untracked-files=all)"

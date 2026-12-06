@@ -1,0 +1,51 @@
+{
+  "status": "AUTO_ROI_PROVISIONAL_BLINDED_QC_REQUIRED",
+  "version": "H03A-v1",
+  "source_H02_metrics_sha256": "bd2155a42c2b33f97402d56a7e2a122e6059a74c1a3f789e945156d889bc6c71",
+  "source_H03_script_sha256": "a469c15a3c8d4e569af36d40673d8bd75fa7abdd6664175eb9be3da708b5f8fc",
+  "script_sha256": "26fec788d680df7e53e7dbc786c488d435d7bb3b0fa20ffe8abadafab7273962",
+  "config": {
+    "downsample": 4,
+    "bright_min_rgb": 145,
+    "neutral_seed_chroma": 10,
+    "neutral_grow_chroma": 16,
+    "seed_texture_sd": 2.5,
+    "grow_texture_sd": 4.5,
+    "relaxed_chroma": 29,
+    "relaxed_texture_sd": 8.0,
+    "minimum_border_component_fraction": 0.001,
+    "minimum_internal_component_fraction": 0.0015,
+    "interior_core_radius_reduced_px": 3,
+    "manual_review_large_exclusion_fraction": 0.04,
+    "manual_review_disagreement_fraction": 0.015,
+    "minimum_evaluable_fraction": 0.4,
+    "200X_maximum_auto_exterior_fraction": 0.15,
+    "relaxed_min_rgb": 135,
+    "texture_window_reduced_px": 5
+  },
+  "fields": 92,
+  "mice": 23,
+  "flagged_fields": 47,
+  "flag_counts": {
+    "PROPOSED_LUMEN": 21,
+    "POSSIBLE_LUMEN": 30,
+    "EXTERIOR_UNCERTAIN": 17,
+    "LARGE_EXTERIOR": 5
+  },
+  "excluded_fields": 0,
+  "primary": "200X HSV_S40; strong ORO-positive pixel fraction in proposed anatomical ROI",
+  "sensitivity": [
+    "HSV_S30",
+    "LAB_A15",
+    "outer-only ROI",
+    "fixed frame",
+    "50X separately"
+  ],
+  "limitations": [
+    "All automatic ROIs provisional. Inspect contact sheets, especially flagged fields, before unblinding.",
+    "Neutral smooth regions are proposed anatomical exclusions, not validated tissue or vessel segmentation. Pale cells, folds, artifacts and non-neutral lumens can be misclassified.",
+    "No automatic rejection; explicit override requires reason. Large 200X exterior exclusions (>15%) or total ROI <40% use conservative frame fallback pending review.",
+    "No treatment labels or statistics. No physical droplet size or intracellular lipid specificity.",
+    "Scale-bar rectangle inherited from H02."
+  ]
+}

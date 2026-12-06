@@ -1,0 +1,678 @@
+{
+  "status": "AUTHENTICATED_EXPORT_FOR_AUTHOR_REVIEW",
+  "authenticated_tiffs": 12,
+  "private_manifest_sha256": "08090cdd92f34386a8b446a11016751121b0885eb875404965bf63e90b3982da",
+  "selection_input_sha256": {
+    "data/histology/animal_metrics.csv": "2aa4da95d40674accaebf3a8d400eed9a5297204a7baccf2d3ca5160d18b5759",
+    "data/histology/archive/H01/review/blinded_qc.csv": "aa4859d88f8029d72d129b04ef60ae16010648a45cc2cd63e6d71ab331621f51",
+    "data/histology/field_metrics.csv": "34ae14067c91393a499652734e5e6a0e471efdc1d13c6595ff36ef6ad02ef29b"
+  },
+  "python": "3.12.16",
+  "pillow": "13.0.0",
+  "selection_rule": "Closest to cohort-by-treatment median of HSV_S40_outer_only_pct at 50x; absolute distance ties within 1e-10 percentage points broken by lower blinded mouse ID; 200x ORO field closest to pooled three-field fixed-frame value (ties by lower blinded field ID); 200x HE field with lowest blinded image ID from same mouse; H01 QC OK required; no appearance-based substitution.",
+  "groups": [
+    {
+      "cohort": "early",
+      "group": "HFD-IgG",
+      "n": 4,
+      "group_median_pct": 11.773186419796424,
+      "selected_mouse": "M008",
+      "selected_mouse_pct": 14.580945851921582,
+      "all_mouse_values": [
+        {
+          "blind_mouse": "M014",
+          "oro_pct": 5.782768364363142
+        },
+        {
+          "blind_mouse": "M015",
+          "oro_pct": 8.965426987671268
+        },
+        {
+          "blind_mouse": "M008",
+          "oro_pct": 14.580945851921582
+        },
+        {
+          "blind_mouse": "M026",
+          "oro_pct": 19.844834364637105
+        }
+      ],
+      "equidistant_candidates": [
+        "M008",
+        "M015"
+      ]
+    },
+    {
+      "cohort": "early",
+      "group": "Chow-IgG",
+      "n": 4,
+      "group_median_pct": 26.749444796954315,
+      "selected_mouse": "M001",
+      "selected_mouse_pct": 42.070960236886634,
+      "all_mouse_values": [
+        {
+          "blind_mouse": "M013",
+          "oro_pct": 8.603511655444215
+        },
+        {
+          "blind_mouse": "M023",
+          "oro_pct": 11.427929357021997
+        },
+        {
+          "blind_mouse": "M001",
+          "oro_pct": 42.070960236886634
+        },
+        {
+          "blind_mouse": "M005",
+          "oro_pct": 44.40714554810648
+        }
+      ],
+      "equidistant_candidates": [
+        "M001",
+        "M023"
+      ]
+    },
+    {
+      "cohort": "early",
+      "group": "PBS",
+      "n": 3,
+      "group_median_pct": 33.69368654822335,
+      "selected_mouse": "M018",
+      "selected_mouse_pct": 33.69368654822335,
+      "all_mouse_values": [
+        {
+          "blind_mouse": "M031",
+          "oro_pct": 22.967057952622675
+        },
+        {
+          "blind_mouse": "M018",
+          "oro_pct": 33.69368654822335
+        },
+        {
+          "blind_mouse": "M029",
+          "oro_pct": 34.210677146416586
+        }
+      ],
+      "equidistant_candidates": [
+        "M018"
+      ]
+    },
+    {
+      "cohort": "late",
+      "group": "HFD-IgG",
+      "n": 4,
+      "group_median_pct": 1.9346975465313028,
+      "selected_mouse": "M004",
+      "selected_mouse_pct": 2.5453680203045685,
+      "all_mouse_values": [
+        {
+          "blind_mouse": "M016",
+          "oro_pct": 0.22047891995943833
+        },
+        {
+          "blind_mouse": "M024",
+          "oro_pct": 1.3240270727580372
+        },
+        {
+          "blind_mouse": "M004",
+          "oro_pct": 2.5453680203045685
+        },
+        {
+          "blind_mouse": "M009",
+          "oro_pct": 7.8594342994264705
+        }
+      ],
+      "equidistant_candidates": [
+        "M004",
+        "M024"
+      ]
+    },
+    {
+      "cohort": "late",
+      "group": "Chow-IgG",
+      "n": 4,
+      "group_median_pct": 4.6926290186125215,
+      "selected_mouse": "M019",
+      "selected_mouse_pct": 2.3875846023688663,
+      "all_mouse_values": [
+        {
+          "blind_mouse": "M030",
+          "oro_pct": 0.682875221846656
+        },
+        {
+          "blind_mouse": "M019",
+          "oro_pct": 2.3875846023688663
+        },
+        {
+          "blind_mouse": "M021",
+          "oro_pct": 6.997673434856176
+        },
+        {
+          "blind_mouse": "M006",
+          "oro_pct": 8.253912859560067
+        }
+      ],
+      "equidistant_candidates": [
+        "M019",
+        "M021"
+      ]
+    },
+    {
+      "cohort": "late",
+      "group": "PBS",
+      "n": 4,
+      "group_median_pct": 4.140080923868272,
+      "selected_mouse": "M003",
+      "selected_mouse_pct": 1.7801618477365428,
+      "all_mouse_values": [
+        {
+          "blind_mouse": "M011",
+          "oro_pct": 0.6500634517766497
+        },
+        {
+          "blind_mouse": "M003",
+          "oro_pct": 1.7801618477365428
+        },
+        {
+          "blind_mouse": "M017",
+          "oro_pct": 6.5
+        },
+        {
+          "blind_mouse": "M028",
+          "oro_pct": 12.064033417935702
+        }
+      ],
+      "equidistant_candidates": [
+        "M003",
+        "M017"
+      ]
+    }
+  ],
+  "panels": [
+    {
+      "panel": "B1",
+      "cohort": "early",
+      "group_code": "HH",
+      "group": "HFD-IgG",
+      "stain": "HE",
+      "blind_mouse": "M008",
+      "blind_id": "I0223",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 11.773186419796424,
+      "mouse_oro_pct": 14.580945851921582,
+      "mouse_200x_pooled_pct": 0.6187782007896221,
+      "selected_field_200x_pct": null,
+      "tiff_sha256": "9c8b16afa8dab8cd10a150efd444da3af8ba72179bc3195ee9a1ff511f209c22",
+      "rgb_sha256": "3603bfaf2f81bddcc236562173752d529b0d2558ba81e1c4ce98d43fb8c1024c",
+      "field": "1",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "B1_I0223_200x.png",
+      "export_png_sha256": "2781aba77389b199cc8519ea31fe0829192220369bbb162aeab10a6fcd0eae19",
+      "export_rgb_sha256": "3603bfaf2f81bddcc236562173752d529b0d2558ba81e1c4ce98d43fb8c1024c",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    },
+    {
+      "panel": "B2",
+      "cohort": "early",
+      "group_code": "CH",
+      "group": "Chow-IgG",
+      "stain": "HE",
+      "blind_mouse": "M001",
+      "blind_id": "I0006",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 26.749444796954315,
+      "mouse_oro_pct": 42.070960236886634,
+      "mouse_200x_pooled_pct": 38.059151156232375,
+      "selected_field_200x_pct": null,
+      "tiff_sha256": "a8ca29f2232109a7d4ad1be95c5db1b0c98c55b32a5439967106014550c2ebbc",
+      "rgb_sha256": "8b55898df447f56413ce8d82ad7ac6a6be4d41190137830f987d5ec4374679be",
+      "field": "base",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "B2_I0006_200x.png",
+      "export_png_sha256": "2b927815092df78b190954a23f06dfe32ea753193fa44b7f9eef7ce1dbe5e010",
+      "export_rgb_sha256": "8b55898df447f56413ce8d82ad7ac6a6be4d41190137830f987d5ec4374679be",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    },
+    {
+      "panel": "B3",
+      "cohort": "early",
+      "group_code": "NH",
+      "group": "PBS",
+      "stain": "HE",
+      "blind_mouse": "M018",
+      "blind_id": "I0045",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 33.69368654822335,
+      "mouse_oro_pct": 33.69368654822335,
+      "mouse_200x_pooled_pct": 8.932582487309645,
+      "selected_field_200x_pct": null,
+      "tiff_sha256": "f8d807600b68f90e932e73e5cb06c0d210e9d35a89dc61e5c1246481b0ab4f89",
+      "rgb_sha256": "226d0473772230f89bba2ab8006361a1ea2d490beace1decd4ef76d4a7774adc",
+      "field": "2",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "B3_I0045_200x.png",
+      "export_png_sha256": "dcd6c3b93e00f747f1563c9691570013e2b94fa08a157e084faf469ba5b5a617",
+      "export_rgb_sha256": "226d0473772230f89bba2ab8006361a1ea2d490beace1decd4ef76d4a7774adc",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    },
+    {
+      "panel": "C1",
+      "cohort": "early",
+      "group_code": "HH",
+      "group": "HFD-IgG",
+      "stain": "ORO",
+      "blind_mouse": "M008",
+      "blind_id": "I0217",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 11.773186419796424,
+      "mouse_oro_pct": 14.580945851921582,
+      "mouse_200x_pooled_pct": 0.6187782007896221,
+      "selected_field_200x_pct": 0.6764488155668359,
+      "tiff_sha256": "bb22a44886e7eab9dc30f6b019f50d40ce3124411c1832158cad0cceb7221736",
+      "rgb_sha256": "d8e502ce86558b526c129888409abf35f280a0285f11384a765c3704d98c5984",
+      "field": "base",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "C1_I0217_200x.png",
+      "export_png_sha256": "f06443a1469d4483a9865e117db5a840a5f8550ebb70b0506a1c0d6ad697ee51",
+      "export_rgb_sha256": "d8e502ce86558b526c129888409abf35f280a0285f11384a765c3704d98c5984",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    },
+    {
+      "panel": "C2",
+      "cohort": "early",
+      "group_code": "CH",
+      "group": "Chow-IgG",
+      "stain": "ORO",
+      "blind_mouse": "M001",
+      "blind_id": "I0177",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 26.749444796954315,
+      "mouse_oro_pct": 42.070960236886634,
+      "mouse_200x_pooled_pct": 38.059151156232375,
+      "selected_field_200x_pct": 39.00359560067682,
+      "tiff_sha256": "9d5dd3b87efe0e07f77711e6565c264f8e040764b5d167173970ea0d052eaec2",
+      "rgb_sha256": "9abdc6349090d88bdd7585b593cba1a1b0c8fe65fd462446140c5026d59d2eaf",
+      "field": "base",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "C2_I0177_200x.png",
+      "export_png_sha256": "6f3ec4969bfc38aedd8261499f61876397e386929f97648e37cd2a0d498066a6",
+      "export_rgb_sha256": "9abdc6349090d88bdd7585b593cba1a1b0c8fe65fd462446140c5026d59d2eaf",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    },
+    {
+      "panel": "C3",
+      "cohort": "early",
+      "group_code": "NH",
+      "group": "PBS",
+      "stain": "ORO",
+      "blind_mouse": "M018",
+      "blind_id": "I0059",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 33.69368654822335,
+      "mouse_oro_pct": 33.69368654822335,
+      "mouse_200x_pooled_pct": 8.932582487309645,
+      "selected_field_200x_pct": 9.320537225042301,
+      "tiff_sha256": "706934dabcd9f28b8884018d62125d7ae983525e9475d4668faac00a41a18ea2",
+      "rgb_sha256": "49a12048cf85ef62fe70dad3d76cbecb56f2143515f4f8119e682b6d48063c4d",
+      "field": "1",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "C3_I0059_200x.png",
+      "export_png_sha256": "c097cc525aefaefa8cebcfe4704eb8dec633809de5edcb7ed2e6ed9f4c7cc9a0",
+      "export_rgb_sha256": "49a12048cf85ef62fe70dad3d76cbecb56f2143515f4f8119e682b6d48063c4d",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    },
+    {
+      "panel": "D1",
+      "cohort": "late",
+      "group_code": "HH",
+      "group": "HFD-IgG",
+      "stain": "HE",
+      "blind_mouse": "M004",
+      "blind_id": "I0066",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 1.9346975465313028,
+      "mouse_oro_pct": 2.5453680203045685,
+      "mouse_200x_pooled_pct": 1.7383319232938523,
+      "selected_field_200x_pct": null,
+      "tiff_sha256": "d64852186bcdbebe79c1a4376d5edfa1c3e93644611395f435ac9e04f365c1e8",
+      "rgb_sha256": "6d5e1cc3172c16106f95beff3f9c0b66c8277fecb2596e3fd98a3e6467786469",
+      "field": "4",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "D1_I0066_200x.png",
+      "export_png_sha256": "c84fdc4f80e3e6c2f420c15a7d5840247e5ca0d0d6e3d18e3e74a4b637b87bee",
+      "export_rgb_sha256": "6d5e1cc3172c16106f95beff3f9c0b66c8277fecb2596e3fd98a3e6467786469",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    },
+    {
+      "panel": "D2",
+      "cohort": "late",
+      "group_code": "CH",
+      "group": "Chow-IgG",
+      "stain": "HE",
+      "blind_mouse": "M019",
+      "blind_id": "I0025",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 4.6926290186125215,
+      "mouse_oro_pct": 2.3875846023688663,
+      "mouse_200x_pooled_pct": 1.8076177382966723,
+      "selected_field_200x_pct": null,
+      "tiff_sha256": "5df8c79cdfd04bb27df7ce5169dd549ee0495440245aa95a6e2eac3798425a24",
+      "rgb_sha256": "b7bfd8842215a038c093d3b44a6936634950c979d30ce2b08d7b6f8f5e55fd98",
+      "field": "3",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "D2_I0025_200x.png",
+      "export_png_sha256": "d8ad9f0945a1f7fe299018921577d9588a755ef4c0fb028da1a5caacd40bd17d",
+      "export_rgb_sha256": "b7bfd8842215a038c093d3b44a6936634950c979d30ce2b08d7b6f8f5e55fd98",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    },
+    {
+      "panel": "D3",
+      "cohort": "late",
+      "group_code": "NH",
+      "group": "PBS",
+      "stain": "HE",
+      "blind_mouse": "M003",
+      "blind_id": "I0183",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 4.140080923868272,
+      "mouse_oro_pct": 1.7801618477365428,
+      "mouse_200x_pooled_pct": 0.6408276931754089,
+      "selected_field_200x_pct": null,
+      "tiff_sha256": "6708a5b2df09d34a4dc2f8a1c42b0806dc04f5bdae7c2cedb8fe8010179fd238",
+      "rgb_sha256": "a737cb8355cf7f0543563023e3b33fd83958241b90f5bd4f279175bb15a0eb5e",
+      "field": "1",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "D3_I0183_200x.png",
+      "export_png_sha256": "b26c6c895ee3533045fff2c9cd6a1ed4f2e2bce3cf11744452365db22f644af5",
+      "export_rgb_sha256": "a737cb8355cf7f0543563023e3b33fd83958241b90f5bd4f279175bb15a0eb5e",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    },
+    {
+      "panel": "E1",
+      "cohort": "late",
+      "group_code": "HH",
+      "group": "HFD-IgG",
+      "stain": "ORO",
+      "blind_mouse": "M004",
+      "blind_id": "I0145",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 1.9346975465313028,
+      "mouse_oro_pct": 2.5453680203045685,
+      "mouse_200x_pooled_pct": 1.7383319232938523,
+      "selected_field_200x_pct": 2.1395410321489003,
+      "tiff_sha256": "2f82d7c24f88b8cc9e88c38231a9a8c4c9c82f63e8dd0b68d4d1bd79d82608bd",
+      "rgb_sha256": "e636a093e3137e72ab5a251d1e48d8e168c26a12d3296867ef3eac76a499ba10",
+      "field": "2",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "E1_I0145_200x.png",
+      "export_png_sha256": "764f18ac295e97e92f7a2ad27911937067898d7fd8bc5ece3f1357d316d815b3",
+      "export_rgb_sha256": "e636a093e3137e72ab5a251d1e48d8e168c26a12d3296867ef3eac76a499ba10",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    },
+    {
+      "panel": "E2",
+      "cohort": "late",
+      "group_code": "CH",
+      "group": "Chow-IgG",
+      "stain": "ORO",
+      "blind_mouse": "M019",
+      "blind_id": "I0247",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 4.6926290186125215,
+      "mouse_oro_pct": 2.3875846023688663,
+      "mouse_200x_pooled_pct": 1.8076177382966723,
+      "selected_field_200x_pct": 1.310384940778342,
+      "tiff_sha256": "bca407b223c98ed8b3e9dd1a391b9db66eb85623508ed81dcb99f86599935842",
+      "rgb_sha256": "0737bce0b096c7ec9bceb00f9b124d2249072cb4c11e403a419a667726051aba",
+      "field": "1",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "E2_I0247_200x.png",
+      "export_png_sha256": "5554bc2a05fb1f02e1de71e61b4b9002009bdf89c423eaff78af8c026bb4cf08",
+      "export_rgb_sha256": "0737bce0b096c7ec9bceb00f9b124d2249072cb4c11e403a419a667726051aba",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    },
+    {
+      "panel": "E3",
+      "cohort": "late",
+      "group_code": "NH",
+      "group": "PBS",
+      "stain": "ORO",
+      "blind_mouse": "M003",
+      "blind_id": "I0109",
+      "nominal_magnification": 200,
+      "group_median_oro_pct": 4.140080923868272,
+      "mouse_oro_pct": 1.7801618477365428,
+      "mouse_200x_pooled_pct": 0.6408276931754089,
+      "selected_field_200x_pct": 0.474672165820643,
+      "tiff_sha256": "c56f107d71b34b58fd41906aa38005c993c1955486fe19b1dac5a88878d8457a",
+      "rgb_sha256": "fd981e71f34f317eec1305c81f2f1d79bc7d5a9d9858d73dc67ba2874037c67a",
+      "field": "1",
+      "full_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "candidate_crop_box": [
+        0,
+        0,
+        1600,
+        1100
+      ],
+      "physical_calibration": "UNVERIFIED",
+      "export_png": "E3_I0109_200x.png",
+      "export_png_sha256": "e86bc152ee40dd8da4ae2aea6e4ebdbeff44ed28bbc35cc0e17e829742470262",
+      "export_rgb_sha256": "fd981e71f34f317eec1305c81f2f1d79bc7d5a9d9858d73dc67ba2874037c67a",
+      "export_box": [
+        0,
+        0,
+        1600,
+        1200
+      ],
+      "annotation": "Original embedded annotation preserved; no newly drawn scale bar"
+    }
+  ],
+  "limitations": [
+    "Retrospective illustrative selection; not a new inferential analysis.",
+    "No biological mask review or physical calibration performed.",
+    "Exported full fields retain original annotations; no crop or intensity transformation applied.",
+    "Review only; no publication artwork or archived measurements altered."
+  ]
+}

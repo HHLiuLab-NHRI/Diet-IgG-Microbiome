@@ -1,0 +1,85 @@
+Sample	Strain	Sex	Diet	Weeks	MouseID
+HFD01	NSG	Female	Normal	4	NSG-HI1-1(♀)F6-167N
+HFD02	NSG	Female	Normal	4	NSG-HI1-2(♀)F6-168N
+HFD03	NSG	Female	High fat	4	NSG-HI1-3(♀)F6-170H
+HFD04	NSG	Female	High fat	4	NSG-HI1-4(♀)F6-172H
+HFD05	NSG	Female	High fat	4	NSG-HI1-5(♀)F6-174H
+HFD06	NSG	Female	Normal	12	NSG-HI1-1(♀)F6-167N
+HFD07	NSG	Female	Normal	12	NSG-HI1-2(♀)F6-168N
+HFD08	NSG	Female	High fat	12	NSG-HI1-3(♀)F6-170H
+HFD09	NSG	Female	High fat	12	NSG-HI1-4(♀)F6-172H
+HFD10	NSG	Female	High fat	12	NSG-HI1-5(♀)F6-174H
+HFD11	NSG	Female	Normal	20	NSG-HI1-1(♀)F6-167N
+HFD12	NSG	Female	Normal	20	NSG-HI1-2(♀)F6-168N
+HFD13	NSG	Female	High fat	20	NSG-HI1-3(♀)F6-170H
+HFD14	NSG	Female	High fat	20	NSG-HI1-4(♀)F6-172H
+HFD15	NSG	Female	High fat	20	NSG-HI1-5(♀)F6-174H
+HFD16	NSG	Male	Normal	4	NSG-HI2-1(♂)F6-201N
+HFD17	NSG	Male	Normal	4	NSG-HI2-2(♂)F6-202N
+HFD18	NSG	Male	High fat	4	NSG-HI2-3(♂)F6-203H
+HFD19	NSG	Male	High fat	4	NSG-HI2-4(♂)F6-205H
+HFD20	NSG	Male	High fat	4	NSG-HI2-5(♂)F6-206H
+HFD21	NSG	Male	Normal	12	NSG-HI2-1(♂)F6-201N
+HFD22	NSG	Male	Normal	12	NSG-HI2-2(♂)F6-202N
+HFD24	NSG	Male	High fat	12	NSG-HI2-4(♂)F6-205H
+HFD26	NSG	Male	Normal	20	NSG-HI2-1(♂)F6-201N
+HFD27	NSG	Male	Normal	20	NSG-HI2-2(♂)F6-202N
+HFD28	NSG	Male	High fat	20	NSG-HI2-3(♂)F6-203H
+HFD29	NSG	Male	High fat	20	NSG-HI2-4(♂)F6-205H
+HFD30	NSG	Male	High fat	20	NSG-HI2-5(♂)F6-206H
+HFD31	NSG	Female	Normal	4	NSG-HI3-1(♀)F6-266N
+HFD32	NSG	Female	Normal	4	NSG-HI3-2(♀)F6-268N
+HFD33	NSG	Female	High fat	4	NSG-HI3-3(♀)F6-271H
+HFD34	NSG	Female	High fat	4	NSG-HI3-4(♀)F6-272H
+HFD35	NSG	Female	High fat	4	NSG-HI3-5(♀)F6-273H
+HFD36	NSG	Female	Normal	12	NSG-HI3-1(♀)F6-266N
+HFD37	NSG	Female	Normal	12	NSG-HI3-2(♀)F6-268N
+HFD38	NSG	Female	High fat	12	NSG-HI3-3(♀)F6-271H
+HFD39	NSG	Female	High fat	12	NSG-HI3-4(♀)F6-272H
+HFD40	NSG	Female	High fat	12	NSG-HI3-5(♀)F6-273H
+HFD41	NSG	Female	Normal	20	NSG-HI3-1(♀)F6-266N
+HFD42	NSG	Female	Normal	20	NSG-HI3-2(♀)F6-268N
+HFD44	NSG	Female	High fat	20	NSG-HI3-4(♀)F6-272H
+HFD45	NSG	Female	High fat	20	NSG-HI3-5(♀)F6-273H
+HFD46	BALB/c	Female	Normal	4	Balb/c-HI2-1(♀) #6N
+HFD48	BALB/c	Female	High fat	4	Balb/c-HI2-3(♀) #8H
+HFD49	BALB/c	Female	High fat	4	Balb/c-HI2-4(♀) #9H
+HFD50	BALB/c	Female	High fat	4	Balb/c-HI2-5(♀) #10H
+HFD51	BALB/c	Female	Normal	12	Balb/c-HI2-1(♀) #6N
+HFD52	BALB/c	Female	Normal	12	Balb/c-HI2-2(♀) #7N
+HFD53	BALB/c	Female	High fat	12	Balb/c-HI2-3(♀) #8H
+HFD54	BALB/c	Female	High fat	12	Balb/c-HI2-4(♀) #9H
+HFD55	BALB/c	Female	High fat	12	Balb/c-HI2-5(♀) #10H
+HFD56	BALB/c	Female	Normal	20	Balb/c-HI2-1(♀) #6N
+HFD57	BALB/c	Female	Normal	20	Balb/c-HI2-2(♀) #7N
+HFD58	BALB/c	Female	High fat	20	Balb/c-HI2-3(♀) #8H
+HFD59	BALB/c	Female	High fat	20	Balb/c-HI2-4(♀) #9H
+HFD60	BALB/c	Female	High fat	20	Balb/c-HI2-5(♀) #10H
+HFD61	BALB/c	Female	Normal	4	Balb/c-HI3-1(♀) #11N
+HFD62	BALB/c	Female	Normal	4	Balb/c-HI3-2(♀) #12N
+HFD63	BALB/c	Female	High fat	4	Balb/c-HI3-3(♀) #13H
+HFD64	BALB/c	Female	High fat	4	Balb/c-HI3-4(♀) #14H
+HFD65	BALB/c	Female	High fat	4	Balb/c-HI3-5(♀) #15H
+HFD66	BALB/c	Female	Normal	12	Balb/c-HI3-1(♀) #11N
+HFD67	BALB/c	Female	Normal	12	Balb/c-HI3-2(♀) #12N
+HFD68	BALB/c	Female	High fat	12	Balb/c-HI3-3(♀) #13H
+HFD69	BALB/c	Female	High fat	12	Balb/c-HI3-4(♀) #14H
+HFD70	BALB/c	Female	High fat	12	Balb/c-HI3-5(♀) #15H
+HFD71	BALB/c	Female	Normal	20	Balb/c-HI3-1(♀) #11N
+HFD72	BALB/c	Female	Normal	20	Balb/c-HI3-2(♀) #12N
+HFD73	BALB/c	Female	High fat	20	Balb/c-HI3-3(♀) #13H
+HFD74	BALB/c	Female	High fat	20	Balb/c-HI3-4(♀) #14H
+HFD75	BALB/c	Female	High fat	20	Balb/c-HI3-5(♀) #15H
+HFD76	BALB/c	Male	Normal	4	Balb/c-HI4-1(♂) #16N
+HFD77	BALB/c	Male	Normal	4	Balb/c-HI4-2(♂) #17N
+HFD78	BALB/c	Male	High fat	4	Balb/c-HI4-3(♂) #18H
+HFD79	BALB/c	Male	High fat	4	Balb/c-HI4-4(♂) #19H
+HFD80	BALB/c	Male	High fat	4	Balb/c-HI4-5(♂) #20H
+HFD81	BALB/c	Male	Normal	12	Balb/c-HI4-1(♂) #16N
+HFD84	BALB/c	Male	High fat	12	Balb/c-HI4-4(♂) #19H
+HFD85	BALB/c	Male	High fat	12	Balb/c-HI4-5(♂) #20H
+HFD86	BALB/c	Male	Normal	20	Balb/c-HI4-1(♂) #16N
+HFD87	BALB/c	Male	Normal	20	Balb/c-HI4-2(♂) #17N
+HFD88	BALB/c	Male	High fat	20	Balb/c-HI4-3(♂) #18H
+HFD89	BALB/c	Male	High fat	20	Balb/c-HI4-4(♂) #19H
+HFD90	BALB/c	Male	High fat	20	Balb/c-HI4-5(♂) #20H

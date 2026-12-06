@@ -1,0 +1,2 @@
+matrix	scope	metric	contrast	estimate	CI95_low	CI95_high	valid_bootstrap_draws	invalid_bootstrap_draws
+SC_native	all_matched	rho	W20_minus_W4	-0.48483894100535246	-0.62323842268648311	-0.25130133641067703	9999	0

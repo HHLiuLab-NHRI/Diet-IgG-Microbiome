@@ -1,0 +1,7 @@
+predictor,endpoint,n,spearman_rho,extreme_permutations,total_permutations,p_exact,p_holm_three,p_holm_six
+Bulk-fecal ASV relative abundance (%),ORO 50x area (%),8,0.0,576,576,1.0,1.0,1.0
+Bead-associated ASV relative abundance (%),ORO 50x area (%),8,-0.7142857142857144,29,576,0.0503472222222222,0.1006944444444444,0.2517361111111111
+Log2 bead-to-total representation,ORO 50x area (%),8,-0.8095238095238096,17,576,0.0295138888888888,0.0885416666666666,0.1770833333333333
+Bulk-fecal ASV relative abundance (%),ORO 200x fixed-frame area (%),8,0.3095238095238095,265,576,0.4600694444444444,1.0,1.0
+Bead-associated ASV relative abundance (%),ORO 200x fixed-frame area (%),8,-0.1904761904761904,373,576,0.6475694444444444,1.0,1.0
+Log2 bead-to-total representation,ORO 200x fixed-frame area (%),8,-0.3809523809523809,197,576,0.3420138888888889,1.0,1.0

@@ -1,0 +1,29 @@
+cohort	MouseID	start_week	end_week	start_sample	end_sample	Strain	Diet	Sex
+primary	Balb/c-HI2-1(♀) #6N	4	20	HFD46	HFD56	BALB/c	Normal	Female
+primary	Balb/c-HI2-3(♀) #8H	4	20	HFD48	HFD58	BALB/c	High fat	Female
+primary	Balb/c-HI2-4(♀) #9H	4	20	HFD49	HFD59	BALB/c	High fat	Female
+primary	Balb/c-HI2-5(♀) #10H	4	20	HFD50	HFD60	BALB/c	High fat	Female
+primary	Balb/c-HI3-1(♀) #11N	4	20	HFD61	HFD71	BALB/c	Normal	Female
+primary	Balb/c-HI3-2(♀) #12N	4	20	HFD62	HFD72	BALB/c	Normal	Female
+primary	Balb/c-HI3-3(♀) #13H	4	20	HFD63	HFD73	BALB/c	High fat	Female
+primary	Balb/c-HI3-4(♀) #14H	4	20	HFD64	HFD74	BALB/c	High fat	Female
+primary	Balb/c-HI3-5(♀) #15H	4	20	HFD65	HFD75	BALB/c	High fat	Female
+primary	Balb/c-HI4-1(♂) #16N	4	20	HFD76	HFD86	BALB/c	Normal	Male
+primary	Balb/c-HI4-2(♂) #17N	4	20	HFD77	HFD87	BALB/c	Normal	Male
+primary	Balb/c-HI4-3(♂) #18H	4	20	HFD78	HFD88	BALB/c	High fat	Male
+primary	Balb/c-HI4-4(♂) #19H	4	20	HFD79	HFD89	BALB/c	High fat	Male
+primary	Balb/c-HI4-5(♂) #20H	4	20	HFD80	HFD90	BALB/c	High fat	Male
+primary	NSG-HI1-1(♀)F6-167N	4	20	HFD01	HFD11	NSG	Normal	Female
+primary	NSG-HI1-2(♀)F6-168N	4	20	HFD02	HFD12	NSG	Normal	Female
+primary	NSG-HI1-3(♀)F6-170H	4	20	HFD03	HFD13	NSG	High fat	Female
+primary	NSG-HI1-4(♀)F6-172H	4	20	HFD04	HFD14	NSG	High fat	Female
+primary	NSG-HI1-5(♀)F6-174H	4	20	HFD05	HFD15	NSG	High fat	Female
+primary	NSG-HI2-1(♂)F6-201N	4	20	HFD16	HFD26	NSG	Normal	Male
+primary	NSG-HI2-2(♂)F6-202N	4	20	HFD17	HFD27	NSG	Normal	Male
+primary	NSG-HI2-3(♂)F6-203H	4	20	HFD18	HFD28	NSG	High fat	Male
+primary	NSG-HI2-4(♂)F6-205H	4	20	HFD19	HFD29	NSG	High fat	Male
+primary	NSG-HI2-5(♂)F6-206H	4	20	HFD20	HFD30	NSG	High fat	Male
+primary	NSG-HI3-1(♀)F6-266N	4	20	HFD31	HFD41	NSG	Normal	Female
+primary	NSG-HI3-2(♀)F6-268N	4	20	HFD32	HFD42	NSG	Normal	Female
+primary	NSG-HI3-4(♀)F6-272H	4	20	HFD34	HFD44	NSG	High fat	Female
+primary	NSG-HI3-5(♀)F6-273H	4	20	HFD35	HFD45	NSG	High fat	Female
